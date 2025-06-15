@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { ExternalLink, Github } from 'lucide-react';
 
@@ -86,13 +85,13 @@ const ProjectsSection = () => {
               key={project.id}
               className={`
                 group relative bg-midnight-indigo/80 backdrop-blur-sm rounded-2xl overflow-hidden
-                transition-all duration-500 hover:scale-105 
-                hover:shadow-2xl hover:shadow-electric-purple/20 animate-scale-in
-                flex flex-col h-full min-h-[420px] max-h-[520px]
+                transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-electric-purple/40
+                animate-scale-in hover:animate-glow
+                flex flex-col h-full min-h-[460px] max-h-[540px]
               `}
               style={{ animationDelay: `${index * 0.2}s` }}
             >
-              {/* Project Image - FULL WIDTH, clamp height for buttons */}
+              {/* Project Image - FULL WIDTH */}
               <div className="relative w-full aspect-[16/9] bg-midnight-indigo flex items-center justify-center">
                 <img
                   src={project.image}
@@ -107,7 +106,7 @@ const ProjectsSection = () => {
               </div>
 
               {/* Project Content */}
-              <div className="p-4 sm:p-6 flex-1 flex flex-col justify-between min-h-[200px]">
+              <div className="p-4 sm:p-6 flex flex-col justify-between flex-1 min-h-[220px]">
                 <div>
                   <div className="flex items-center justify-between mb-3">
                     <span className="text-xs sm:text-sm text-neon-pink font-medium px-2 sm:px-3 py-1 bg-neon-pink/10 rounded-full">
@@ -119,7 +118,7 @@ const ProjectsSection = () => {
                   </h3>
                   <p
                     className={`
-                      text-text-light/80 mb-3 text-sm sm:text-base transition-all duration-300 
+                      text-text-light/80 mb-3 text-sm sm:text-base transition-all duration-300
                       line-clamp-2
                     `}
                   >
@@ -139,30 +138,28 @@ const ProjectsSection = () => {
                   ))}
                 </div>
 
-                {/* Action Buttons -- always visible */}
-                <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mt-auto z-50">
+                {/* Action Buttons - always visible, flex-row no wrap*/}
+                <div className="flex gap-4 mt-2">
                   <a
                     href={project.demoUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex-1 px-3 sm:px-4 py-2 bg-gradient-blue text-white text-center rounded-lg 
-                             transition-all duration-300 hover:scale-105 hover:shadow-lg 
-                             hover:shadow-blue-500/25 flex items-center justify-center gap-2 text-sm sm:text-base"
-                    style={{ minWidth: 0 }}
+                               transition-all duration-300 hover:scale-105 hover:shadow-lg 
+                               hover:shadow-blue-500/25 flex items-center justify-center gap-2 text-sm sm:text-base min-w-0"
                   >
-                    <ExternalLink size={14} />
+                    <ExternalLink size={16} />
                     Live Demo
                   </a>
                   <a
                     href={project.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-1 px-3 sm:px-4 py-2 text-electric-purple border-0
-                             text-center rounded-lg transition-all duration-300 hover:bg-electric-purple 
-                             hover:text-white hover:scale-105 flex items-center justify-center gap-2 text-sm sm:text-base"
-                    style={{ minWidth: 0 }}
+                    className="flex-1 px-3 sm:px-4 py-2 border-2 border-electric-purple text-electric-purple
+                               text-center rounded-lg transition-all duration-300 hover:bg-electric-purple 
+                               hover:text-white hover:scale-105 flex items-center justify-center gap-2 text-sm sm:text-base min-w-0"
                   >
-                    <Github size={14} />
+                    <Github size={16} />
                     GitHub
                   </a>
                 </div>
@@ -194,4 +191,3 @@ const ProjectsSection = () => {
 };
 
 export default ProjectsSection;
-
