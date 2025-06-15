@@ -1,0 +1,153 @@
+
+import React, { useState } from 'react';
+
+const ProjectsSection = () => {
+  const [selectedProject, setSelectedProject] = useState<number | null>(null);
+
+  const projects = [
+    {
+      id: 1,
+      title: 'E-Commerce Platform',
+      category: 'Full-Stack Development',
+      description: 'A modern e-commerce platform built with React, Node.js, and MongoDB. Features include real-time inventory, payment processing, and admin dashboard.',
+      technologies: ['React', 'Node.js', 'MongoDB', 'Stripe', 'Socket.io'],
+      image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop',
+      demoUrl: '#',
+      githubUrl: '#'
+    },
+    {
+      id: 2,
+      title: 'AI Dashboard',
+      category: 'Data Visualization',
+      description: 'Interactive dashboard for AI model performance monitoring with real-time analytics and customizable charts using D3.js and React.',
+      technologies: ['React', 'D3.js', 'Python', 'FastAPI', 'PostgreSQL'],
+      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop',
+      demoUrl: '#',
+      githubUrl: '#'
+    },
+    {
+      id: 3,
+      title: 'Social Media App',
+      category: 'Mobile Development',
+      description: 'Cross-platform social media application with real-time messaging, photo sharing, and social features built with React Native.',
+      technologies: ['React Native', 'Firebase', 'Redux', 'Expo', 'TypeScript'],
+      image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=400&fit=crop',
+      demoUrl: '#',
+      githubUrl: '#'
+    },
+    {
+      id: 4,
+      title: 'Task Management Tool',
+      category: 'Productivity',
+      description: 'Collaborative task management platform with team features, time tracking, and project analytics built with modern web technologies.',
+      technologies: ['Vue.js', 'Express.js', 'MySQL', 'WebSocket', 'Docker'],
+      image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=400&fit=crop',
+      demoUrl: '#',
+      githubUrl: '#'
+    }
+  ];
+
+  return (
+    <section id="projects" className="py-20 px-4 sm:px-6 lg:px-8 bg-jet-black/50">
+      <div className="max-w-7xl mx-auto">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-space-grotesk font-bold text-gradient mb-4">
+            Featured Projects
+          </h2>
+          <p className="text-xl text-text-light/80 max-w-3xl mx-auto">
+            A showcase of my recent work and creative solutions
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {projects.map((project, index) => (
+            <div
+              key={project.id}
+              className={`group relative bg-midnight-indigo/30 backdrop-blur-sm border border-electric-purple/20 
+                         rounded-2xl overflow-hidden transition-all duration-500 hover:scale-105 
+                         hover:shadow-2xl hover:shadow-electric-purple/20 animate-scale-in`}
+              style={{ animationDelay: `${index * 0.2}s` }}
+            >
+              {/* Project Image */}
+              <div className="relative h-48 overflow-hidden">
+                <div className="w-full h-full bg-gradient-to-br from-electric-purple/20 to-neon-pink/20 flex items-center justify-center">
+                  <span className="text-2xl font-bold text-gradient">{project.title}</span>
+                </div>
+                <div className="absolute inset-0 bg-gradient-to-t from-midnight-indigo/80 to-transparent"></div>
+              </div>
+
+              {/* Project Content */}
+              <div className="p-6">
+                <div className="flex items-center justify-between mb-3">
+                  <span className="text-sm text-neon-pink font-medium px-3 py-1 bg-neon-pink/10 rounded-full">
+                    {project.category}
+                  </span>
+                </div>
+
+                <h3 className="text-xl font-space-grotesk font-semibold text-white mb-3 group-hover:text-gradient transition-all duration-300">
+                  {project.title}
+                </h3>
+
+                <p className="text-text-light/80 mb-4 line-clamp-3">
+                  {project.description}
+                </p>
+
+                {/* Technologies */}
+                <div className="flex flex-wrap gap-2 mb-6">
+                  {project.technologies.map((tech, techIndex) => (
+                    <span
+                      key={techIndex}
+                      className="text-xs px-2 py-1 bg-electric-purple/10 text-electric-purple rounded-md"
+                    >
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+
+                {/* Action Buttons */}
+                <div className="flex gap-4">
+                  <a
+                    href={project.demoUrl}
+                    className="flex-1 px-4 py-2 bg-gradient-blue text-white text-center rounded-lg 
+                             transition-all duration-300 hover:scale-105 hover:shadow-lg 
+                             hover:shadow-blue-500/25"
+                  >
+                    Live Demo
+                  </a>
+                  <a
+                    href={project.githubUrl}
+                    className="flex-1 px-4 py-2 border border-electric-purple text-electric-purple 
+                             text-center rounded-lg transition-all duration-300 hover:bg-electric-purple 
+                             hover:text-white hover:scale-105"
+                  >
+                    GitHub
+                  </a>
+                </div>
+              </div>
+
+              {/* Hover Glow Effect */}
+              <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none">
+                <div className="absolute inset-0 bg-gradient-to-r from-electric-purple/5 to-neon-pink/5 animate-glow"></div>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div className="text-center mt-12">
+          <a
+            href="https://github.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center px-8 py-4 border-2 border-electric-purple text-electric-purple 
+                     font-semibold rounded-lg transition-all duration-300 hover:bg-electric-purple 
+                     hover:text-white hover:scale-105 hover:shadow-lg hover:shadow-electric-purple/25"
+          >
+            View All Projects on GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default ProjectsSection;
