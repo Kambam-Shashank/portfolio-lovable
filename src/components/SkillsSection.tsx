@@ -1,3 +1,4 @@
+
 import React from 'react';
 
 const SkillsSection = () => {
@@ -19,16 +20,8 @@ const SkillsSection = () => {
         { name: 'Docker', level: 78 },
         { name: 'AWS', level: 75 },
       ]
-    },
-    {
-      title: 'Design & UX',
-      skills: [
-        { name: 'Figma', level: 90 },
-        { name: 'Adobe XD', level: 85 },
-        { name: 'UI/UX Design', level: 88 },
-        { name: 'Prototyping', level: 92 },
-      ]
     }
+    // "Design & UX" category removed
   ];
 
   // Updated technologies list as requested by the user.

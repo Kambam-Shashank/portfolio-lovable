@@ -87,7 +87,6 @@ const ProjectsSection = () => {
                     group relative bg-midnight-indigo/80 backdrop-blur-sm rounded-2xl overflow-visible
                     transition-transform duration-500 hover:shadow-2xl hover:shadow-electric-purple/40 hover:-translate-y-2 hover:scale-105
                     flex flex-col h-full min-h-[530px] max-h-[620px] mb-12
-                    ${isFoodMunch ? 'lg:mb-4' : ''}
                   `}
                   style={{ animationDelay: `${index * 0.2}s` }}
                 >
@@ -135,8 +134,8 @@ const ProjectsSection = () => {
                         </span>
                       ))}
                     </div>
-                    {/* Button group: Only render here if NOT (Food Munch on large screens) */}
-                    <div className={`mt-auto ${isFoodMunch ? 'lg:hidden' : ''}`}>
+                    {/* Button group: Always inside the card for all projects */}
+                    <div className="mt-auto">
                       <div className="flex gap-4">
                         <a
                           href={project.demoUrl}
@@ -147,7 +146,9 @@ const ProjectsSection = () => {
                                     hover:shadow-blue-500/25 flex items-center justify-center gap-2 text-sm sm:text-base min-w-0 font-semibold"
                         >
                           Live Demo
-                          <span className="ml-2"><ExternalLink size={16} /></span>
+                          <span className="ml-2">
+                            <ExternalLink size={16} />
+                          </span>
                         </a>
                         <a
                           href={project.githubUrl}
@@ -158,7 +159,9 @@ const ProjectsSection = () => {
                                     hover:text-white hover:scale-105 flex items-center justify-center gap-2 text-sm sm:text-base min-w-0 font-semibold border-solid"
                         >
                           GitHub
-                          <span className="ml-2"><Github size={16} /></span>
+                          <span className="ml-2">
+                            <Github size={16} />
+                          </span>
                         </a>
                       </div>
                       <div className="h-2 sm:h-3"></div>
@@ -169,35 +172,6 @@ const ProjectsSection = () => {
                     <div className="absolute inset-0 bg-gradient-to-r from-electric-purple/5 to-neon-pink/5"></div>
                   </div>
                 </div>
-                {/* For Food Munch: Button group OUTSIDE card only on lg+ screens */}
-                {isFoodMunch && (
-                  <div className="hidden lg:flex w-full -mt-2 mb-12">
-                    <div className="flex gap-4 w-full">
-                      <a
-                        href={project.demoUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex-1 px-3 sm:px-4 py-2 bg-gradient-blue text-white text-center rounded-lg 
-                                  transition-all duration-300 hover:scale-105 hover:shadow-lg 
-                                  hover:shadow-blue-500/25 flex items-center justify-center gap-2 text-sm sm:text-base min-w-0 font-semibold"
-                      >
-                        Live Demo
-                        <span className="ml-2"><ExternalLink size={16} /></span>
-                      </a>
-                      <a
-                        href={project.githubUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex-1 px-3 sm:px-4 py-2 border-2 border-electric-purple text-electric-purple
-                                  text-center rounded-lg transition-all duration-300 hover:bg-electric-purple 
-                                  hover:text-white hover:scale-105 flex items-center justify-center gap-2 text-sm sm:text-base min-w-0 font-semibold border-solid"
-                      >
-                        GitHub
-                        <span className="ml-2"><Github size={16} /></span>
-                      </a>
-                    </div>
-                  </div>
-                )}
               </React.Fragment>
             );
           })}
