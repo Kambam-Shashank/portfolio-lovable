@@ -98,12 +98,17 @@ const ProjectsSection = () => {
                   src={project.image}
                   alt={project.title}
                   className="w-full h-full object-cover object-top brightness-110 contrast-110 saturate-110 
-                  transition-transform duration-500 scale-110 group-hover:scale-100"
+                  transition-transform duration-500 scale-110 group-hover:scale-100 z-10 bg-gradient-to-r from-midnight-indigo to-jet-black"
+                  onError={() => {
+                    console.log('Image failed to load:', project.image);
+                  }}
+                  style={{ backgroundColor: '#1f1f47' }}
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-midnight-indigo/80 to-transparent"></div>
+                {/* Make overlay semi-transparent and pointer-events-none */}
+                <div className="absolute inset-0 bg-gradient-to-t from-midnight-indigo/70 to-transparent pointer-events-none z-20"></div>
                 
                 {/* Hover Description Overlay */}
-                <div className="absolute inset-0 bg-midnight-indigo/95 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center p-4 sm:p-6">
+                <div className="absolute inset-0 bg-midnight-indigo/95 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center p-4 sm:p-6 z-30">
                   <div className="text-center">
                     <h3 className="text-lg sm:text-xl font-space-grotesk font-semibold text-gradient mb-2 sm:mb-3">
                       {project.title}
