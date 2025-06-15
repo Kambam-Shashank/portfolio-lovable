@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react';
 import { ExternalLink, Github } from 'lucide-react';
 
@@ -69,19 +70,25 @@ const ProjectsSection = () => {
               style={{ animationDelay: `${index * 0.2}s` }}
             >
               {/* Project Image */}
-              <div className="relative h-48 overflow-hidden">
-                {project.id === 1 || project.id === 2 || project.id === 3 || project.id === 4 ? (
-                  <img 
-                    src={project.image} 
-                    alt={project.title}
-                    className="w-full h-full object-cover object-top brightness-110 contrast-110 saturate-110"
-                  />
-                ) : (
-                  <div className="w-full h-full bg-gradient-to-br from-electric-purple/20 to-neon-pink/20 flex items-center justify-center">
-                    <span className="text-2xl font-bold text-gradient">{project.title}</span>
+              <div className="relative h-56 overflow-hidden">
+                <img 
+                  src={project.image} 
+                  alt={project.title}
+                  className="w-full h-full object-cover object-top brightness-110 contrast-110 saturate-110 transition-transform duration-500 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-midnight-indigo/80 to-transparent"></div>
+                
+                {/* Hover Description Overlay */}
+                <div className="absolute inset-0 bg-midnight-indigo/95 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center p-6">
+                  <div className="text-center">
+                    <h3 className="text-xl font-space-grotesk font-semibold text-gradient mb-3">
+                      {project.title}
+                    </h3>
+                    <p className="text-text-light/90 text-sm leading-relaxed">
+                      {project.description}
+                    </p>
                   </div>
-                )}
-                <div className="absolute inset-0 bg-gradient-to-t from-midnight-indigo/60 to-transparent"></div>
+                </div>
               </div>
 
               {/* Project Content */}
@@ -96,7 +103,7 @@ const ProjectsSection = () => {
                   {project.title}
                 </h3>
 
-                <p className="text-text-light/80 mb-4 line-clamp-3">
+                <p className="text-text-light/80 mb-4 line-clamp-2">
                   {project.description}
                 </p>
 
