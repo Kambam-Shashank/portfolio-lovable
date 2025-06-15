@@ -47,11 +47,11 @@ const ProjectsSection = () => {
     },
     {
       id: 5,
-      title: 'TaskFlow Manager',
-      category: 'Productivity Application',
-      description: 'A comprehensive task management application that helps teams organize, track, and collaborate on projects efficiently. Features include real-time collaboration, deadline tracking, progress visualization, and integrated communication tools.',
-      technologies: ['React.js', 'TypeScript', 'Tailwind CSS', 'Firebase'],
-      image: 'https://res.cloudinary.com/di7esue4w/image/upload/v1748884200/task-manager-screenshot_example.png',
+      title: 'Hotelier',
+      category: 'Rooms Booking App',
+      description: 'Hotelier offers a seamless online platform for discovering and booking a wide range of hotel accommodations to suit every traveler\'s needs.',
+      technologies: ['HTML', 'CSS'],
+      image: 'https://res.cloudinary.com/ddmjgxxon/image/upload/v1749012434/Screenshot_2025-06-04_093515_h3tssu.png',
       demoUrl: '#',
       githubUrl: '#'
     },
