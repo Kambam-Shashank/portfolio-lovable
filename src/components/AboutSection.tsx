@@ -46,10 +46,12 @@ const AboutSection = () => {
           <div className="animate-slide-in-left">
             <div className="relative">
               <div className="w-80 h-80 mx-auto lg:mx-0 rounded-2xl bg-gradient-purple p-1">
-                <div className="w-full h-full bg-jet-black rounded-2xl flex items-center justify-center">
-                  <div className="w-72 h-72 bg-gradient-to-br from-electric-purple/20 to-neon-pink/20 rounded-xl flex items-center justify-center">
-                    <span className="text-6xl font-bold text-gradient">S</span>
-                  </div>
+                <div className="w-full h-full bg-jet-black rounded-2xl overflow-hidden">
+                  <img 
+                    src="https://res.cloudinary.com/di7esue4w/image/upload/v1748721348/img2_m1guxo.jpg" 
+                    alt="Shashank"
+                    className="w-full h-full object-cover rounded-xl"
+                  />
                 </div>
               </div>
               
