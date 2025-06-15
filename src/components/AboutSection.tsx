@@ -4,19 +4,7 @@ import React from 'react';
 const AboutSection = () => {
   const timelineItems = [
     {
-      year: '2024',
-      title: 'Senior Frontend Developer',
-      company: 'TechCorp Inc.',
-      description: 'Leading frontend development for enterprise applications using React, TypeScript, and modern design systems.'
-    },
-    {
-      year: '2022',
-      title: 'UI/UX Developer',
-      company: 'DesignStudio Pro',
-      description: 'Bridged design and development, creating pixel-perfect interfaces and interactive prototypes.'
-    },
-    {
-      year: '2020',
+      year: '2023',
       title: 'Frontend Developer',
       company: 'StartupXYZ',
       description: 'Built responsive web applications from concept to deployment, focusing on performance and user experience.'
@@ -45,7 +33,7 @@ const AboutSection = () => {
           {/* Profile Image and Info */}
           <div className="animate-slide-in-left">
             <div className="relative">
-              <div className="w-80 h-80 mx-auto lg:mx-0 rounded-2xl bg-gradient-purple p-1">
+              <div className="w-80 h-80 mx-auto lg:mx-0 rounded-2xl bg-jet-black p-1">
                 <div className="w-full h-full bg-jet-black rounded-2xl overflow-hidden">
                   <img 
                     src="https://res.cloudinary.com/di7esue4w/image/upload/v1748721348/img2_m1guxo.jpg" 
