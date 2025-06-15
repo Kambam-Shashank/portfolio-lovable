@@ -84,7 +84,7 @@ const ProjectsSection = () => {
           {projects.map((project, index) => (
             <div
               key={project.id}
-              className={`group relative bg-midnight-indigo/30 backdrop-blur-sm border border-electric-purple/20 
+              className={`group relative backdrop-blur-sm border border-electric-purple/20 
                          rounded-2xl overflow-hidden transition-all duration-500 hover:scale-105 
                          hover:shadow-2xl hover:shadow-electric-purple/20 animate-scale-in`}
               style={{ animationDelay: `${index * 0.2}s` }}
@@ -192,3 +192,4 @@ const ProjectsSection = () => {
 };
 
 export default ProjectsSection;
+
