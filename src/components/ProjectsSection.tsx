@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react';
 import { ExternalLink, Github } from 'lucide-react';
 
@@ -123,7 +124,17 @@ const ProjectsSection = () => {
                   {project.title}
                 </h3>
 
-                <p className="text-text-light/80 mb-4 line-clamp-2 text-sm sm:text-base">
+                {/* Project Description with expanding effect */}
+                <p
+                  className={`
+                    text-text-light/80 mb-4 text-sm sm:text-base transition-all duration-300
+                    line-clamp-2 group-hover:line-clamp-none
+                  `}
+                  style={{
+                    maxHeight: '3em', // for transition
+                    transition: 'max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1)',
+                  }}
+                >
                   {project.description}
                 </p>
 
