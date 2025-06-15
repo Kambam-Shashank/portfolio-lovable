@@ -1,10 +1,8 @@
 
-import React, { useState } from 'react';
+import React from 'react';
 import { ExternalLink, Github } from 'lucide-react';
 
 const ProjectsSection = () => {
-  const [selectedProject, setSelectedProject] = useState<number | null>(null);
-
   const projects = [
     {
       id: 1,
@@ -85,13 +83,13 @@ const ProjectsSection = () => {
             <div
               key={project.id}
               className={`
-                group relative bg-midnight-indigo/80 backdrop-blur-sm rounded-2xl overflow-visible 
+                group relative bg-midnight-indigo/80 backdrop-blur-sm rounded-2xl overflow-visible
                 transition-transform duration-500 hover:shadow-2xl hover:shadow-electric-purple/40 hover:-translate-y-2 hover:scale-105
-                flex flex-col h-full min-h-[500px] max-h-[580px] mb-8
+                flex flex-col h-full min-h-[530px] max-h-[620px] mb-12
               `}
               style={{ animationDelay: `${index * 0.2}s` }}
             >
-              {/* Project Image - FULL WIDTH */}
+              {/* Project Image */}
               <div className="relative w-full aspect-[16/9] bg-midnight-indigo flex items-center justify-center">
                 <img
                   src={project.image}
@@ -105,8 +103,8 @@ const ProjectsSection = () => {
                 <div className="absolute inset-0 bg-gradient-to-t from-midnight-indigo/40 to-transparent pointer-events-none z-20"></div>
               </div>
 
-              {/* Project Content */}
-              <div className="p-4 sm:p-6 flex flex-col justify-between flex-1 min-h-[220px] pb-2">
+              {/* Card Content (Title, description, tech) */}
+              <div className="flex flex-col flex-1 px-4 sm:px-6 pt-4 sm:pt-6 pb-2">
                 <div>
                   <div className="flex items-center justify-between mb-3">
                     <span className="text-xs sm:text-sm text-neon-pink font-medium px-2 sm:px-3 py-1 bg-neon-pink/10 rounded-full">
@@ -125,7 +123,6 @@ const ProjectsSection = () => {
                     {project.description}
                   </p>
                 </div>
-
                 {/* Technologies */}
                 <div className="flex flex-wrap gap-1 sm:gap-2 mb-4">
                   {project.technologies.map((tech, techIndex) => (
@@ -138,30 +135,34 @@ const ProjectsSection = () => {
                   ))}
                 </div>
 
-                {/* Action Buttons with extra margin at bottom */}
-                <div className="flex gap-4 mt-2 mb-6">
-                  <a
-                    href={project.demoUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex-1 px-3 sm:px-4 py-2 bg-gradient-blue text-white text-center rounded-lg 
-                               transition-all duration-300 hover:scale-105 hover:shadow-lg 
-                               hover:shadow-blue-500/25 flex items-center justify-center gap-2 text-sm sm:text-base min-w-0"
-                  >
-                    Live Demo
-                    <span className="ml-2"><ExternalLink size={16} /></span>
-                  </a>
-                  <a
-                    href={project.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex-1 px-3 sm:px-4 py-2 border-2 border-electric-purple text-electric-purple
-                               text-center rounded-lg transition-all duration-300 hover:bg-electric-purple 
-                               hover:text-white hover:scale-105 flex items-center justify-center gap-2 text-sm sm:text-base min-w-0 border-solid"
-                  >
-                    GitHub
-                    <span className="ml-2"><Github size={16} /></span>
-                  </a>
+                {/* "mt-auto" pushes this footer to the bottom of the card */}
+                <div className="mt-auto">
+                  <div className="flex gap-4 mb-0">
+                    <a
+                      href={project.demoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex-1 px-3 sm:px-4 py-2 bg-gradient-blue text-white text-center rounded-lg 
+                                transition-all duration-300 hover:scale-105 hover:shadow-lg 
+                                hover:shadow-blue-500/25 flex items-center justify-center gap-2 text-sm sm:text-base min-w-0 font-semibold"
+                    >
+                      Live Demo
+                      <span className="ml-2"><ExternalLink size={16} /></span>
+                    </a>
+                    <a
+                      href={project.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex-1 px-3 sm:px-4 py-2 border-2 border-electric-purple text-electric-purple
+                                text-center rounded-lg transition-all duration-300 hover:bg-electric-purple 
+                                hover:text-white hover:scale-105 flex items-center justify-center gap-2 text-sm sm:text-base min-w-0 font-semibold border-solid"
+                    >
+                      GitHub
+                      <span className="ml-2"><Github size={16} /></span>
+                    </a>
+                  </div>
+                  {/* Extra bottom margin below the buttons for clear separation */}
+                  <div className="h-2 sm:h-3"></div>
                 </div>
               </div>
 
@@ -191,4 +192,3 @@ const ProjectsSection = () => {
 };
 
 export default ProjectsSection;
-
