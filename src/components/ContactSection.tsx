@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { useToast } from '@/hooks/use-toast';
 import { Instagram, Linkedin } from 'lucide-react';
@@ -190,20 +189,39 @@ const ContactSection = () => {
               <div>
                 <h4 className="text-lg font-semibold text-white mb-4">Follow Me</h4>
                 <div className="flex gap-4">
-                  {socialLinks.map((social, index) => (
-                    <a
-                      key={index}
-                      href={social.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-12 h-12 bg-midnight-indigo/50 border border-electric-purple/20 
-                               rounded-lg flex items-center justify-center text-text-light 
-                               transition-all duration-300 hover:bg-electric-purple 
-                               hover:text-white hover:scale-110 hover:animate-glow"
-                    >
-                      {social.icon}
-                    </a>
-                  ))}
+                  <a
+                    href={socialLinks[0].url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-12 h-12 bg-midnight-indigo/50 border border-electric-purple/20 
+                             rounded-lg flex items-center justify-center text-text-light 
+                             transition-all duration-300 hover:bg-gray-800 hover:border-gray-600
+                             hover:text-white hover:scale-110"
+                  >
+                    {socialLinks[0].icon}
+                  </a>
+                  <a
+                    href={socialLinks[1].url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-12 h-12 bg-midnight-indigo/50 border border-electric-purple/20 
+                             rounded-lg flex items-center justify-center text-text-light 
+                             transition-all duration-300 hover:bg-blue-600 hover:border-blue-500
+                             hover:text-white hover:scale-110"
+                  >
+                    {socialLinks[1].icon}
+                  </a>
+                  <a
+                    href={socialLinks[2].url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-12 h-12 bg-midnight-indigo/50 border border-electric-purple/20 
+                             rounded-lg flex items-center justify-center text-text-light 
+                             transition-all duration-300 hover:bg-gradient-to-br hover:from-purple-600 
+                             hover:to-pink-500 hover:border-pink-400 hover:text-white hover:scale-110"
+                  >
+                    {socialLinks[2].icon}
+                  </a>
                 </div>
               </div>
             </div>
