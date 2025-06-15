@@ -85,8 +85,7 @@ const ProjectsSection = () => {
               key={project.id}
               className={`
                 group relative bg-midnight-indigo/80 backdrop-blur-sm rounded-2xl overflow-hidden
-                transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-electric-purple/40
-                animate-scale-in hover:animate-glow
+                transition-all duration-300 hover:shadow-2xl hover:shadow-electric-purple/30 hover:-translate-y-2
                 flex flex-col h-full min-h-[460px] max-h-[540px]
               `}
               style={{ animationDelay: `${index * 0.2}s` }}
@@ -138,8 +137,8 @@ const ProjectsSection = () => {
                   ))}
                 </div>
 
-                {/* Action Buttons - always visible, flex-row no wrap*/}
-                <div className="flex gap-4 mt-2">
+                {/* Action Buttons */}
+                <div className="flex gap-4 mt-2 pb-3">
                   <a
                     href={project.demoUrl}
                     target="_blank"
@@ -148,8 +147,8 @@ const ProjectsSection = () => {
                                transition-all duration-300 hover:scale-105 hover:shadow-lg 
                                hover:shadow-blue-500/25 flex items-center justify-center gap-2 text-sm sm:text-base min-w-0"
                   >
-                    <ExternalLink size={16} />
                     Live Demo
+                    <ExternalLink size={16} />
                   </a>
                   <a
                     href={project.githubUrl}
@@ -159,15 +158,15 @@ const ProjectsSection = () => {
                                text-center rounded-lg transition-all duration-300 hover:bg-electric-purple 
                                hover:text-white hover:scale-105 flex items-center justify-center gap-2 text-sm sm:text-base min-w-0"
                   >
-                    <Github size={16} />
                     GitHub
+                    <Github size={16} />
                   </a>
                 </div>
               </div>
 
-              {/* Hover Glow Effect */}
-              <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none">
-                <div className="absolute inset-0 bg-gradient-to-r from-electric-purple/5 to-neon-pink/5 animate-glow"></div>
+              {/* Subtle Overlay on hover */}
+              <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+                <div className="absolute inset-0 bg-gradient-to-r from-electric-purple/5 to-neon-pink/5"></div>
               </div>
             </div>
           ))}
