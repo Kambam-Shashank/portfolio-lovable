@@ -98,10 +98,12 @@ const SkillsSection = () => {
                 className="px-3 sm:px-4 py-2 bg-midnight-indigo/50 border border-electric-purple/20 
                          text-text-light rounded-full transition-all duration-300 
                          hover:bg-electric-purple/20 hover:border-electric-purple 
-                         hover:text-electric-purple hover:scale-105 animate-fade-in text-sm sm:text-base hover:animate-rotate-360"
+                         hover:text-electric-purple hover:scale-105 animate-fade-in text-sm sm:text-base"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
-                {tech}
+                <span className="inline-block transition-transform duration-700 hover:animate-rotate-360">
+                  {tech}
+                </span>
               </span>
             ))}
           </div>
