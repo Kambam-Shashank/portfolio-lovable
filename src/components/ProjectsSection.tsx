@@ -44,6 +44,26 @@ const ProjectsSection = () => {
       image: 'https://res.cloudinary.com/di7esue4w/image/upload/v1748881903/Screenshot_2025-06-02_220130_nxrl7m.png',
       demoUrl: 'https://jobs-search-phi.vercel.app/',
       githubUrl: 'https://github.com/Kambam-Shashank/Jobs-Search'
+    },
+    {
+      id: 5,
+      title: 'TaskFlow Manager',
+      category: 'Productivity Application',
+      description: 'A comprehensive task management application that helps teams organize, track, and collaborate on projects efficiently. Features include real-time collaboration, deadline tracking, progress visualization, and integrated communication tools.',
+      technologies: ['React.js', 'TypeScript', 'Tailwind CSS', 'Firebase'],
+      image: 'https://res.cloudinary.com/di7esue4w/image/upload/v1748884200/task-manager-screenshot_example.png',
+      demoUrl: '#',
+      githubUrl: '#'
+    },
+    {
+      id: 6,
+      title: 'HealthTracker Pro',
+      category: 'Health & Fitness App',
+      description: 'A modern health tracking application that monitors daily activities, nutrition, sleep patterns, and wellness goals. Includes personalized insights, progress charts, and integration with wearable devices for comprehensive health management.',
+      technologies: ['React.js', 'Chart.js', 'CSS3', 'Local Storage API'],
+      image: 'https://res.cloudinary.com/di7esue4w/image/upload/v1748884300/health-tracker-screenshot_example.png',
+      demoUrl: '#',
+      githubUrl: '#'
     }
   ];
 
