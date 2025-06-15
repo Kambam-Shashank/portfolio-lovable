@@ -1,4 +1,3 @@
-
 import React from 'react';
 
 const AboutSection = () => {
@@ -10,9 +9,9 @@ const AboutSection = () => {
       description: 'Built responsive web applications from concept to deployment, focusing on performance and user experience.'
     },
     {
-      year: '2019',
-      title: 'Computer Science Graduate',
-      company: 'University of Technology',
+      year: '2028',
+      title: 'Computer Science UnderGraduate',
+      company: 'Nxtwave Institution of Advanced Technology',
       description: 'Graduated with honors, specializing in web technologies and human-computer interaction.'
     }
   ];
