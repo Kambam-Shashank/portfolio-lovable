@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 
 const ProjectsSection = () => {
@@ -7,11 +6,11 @@ const ProjectsSection = () => {
   const projects = [
     {
       id: 1,
-      title: 'E-Commerce Platform',
-      category: 'Full-Stack Development',
-      description: 'A modern e-commerce platform built with React, Node.js, and MongoDB. Features include real-time inventory, payment processing, and admin dashboard.',
-      technologies: ['React', 'Node.js', 'MongoDB', 'Stripe', 'Socket.io'],
-      image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop',
+      title: 'Online liquor mart',
+      category: 'Frontend Responsive Website',
+      description: 'A modern online liquor mart platform offering a wide selection of premium wines, spirits, and beverages with an intuitive shopping experience, detailed product information, and seamless checkout process.',
+      technologies: ['HTML', 'CSS', 'JavaScript', 'AI Tools'],
+      image: 'https://res.cloudinary.com/di7esue4w/image/upload/v1748881410/Screenshot_2025-06-02_211323_asizbf.png',
       demoUrl: '#',
       githubUrl: '#'
     },
@@ -70,9 +69,17 @@ const ProjectsSection = () => {
             >
               {/* Project Image */}
               <div className="relative h-48 overflow-hidden">
-                <div className="w-full h-full bg-gradient-to-br from-electric-purple/20 to-neon-pink/20 flex items-center justify-center">
-                  <span className="text-2xl font-bold text-gradient">{project.title}</span>
-                </div>
+                {project.id === 1 ? (
+                  <img 
+                    src={project.image} 
+                    alt={project.title}
+                    className="w-full h-full object-cover"
+                  />
+                ) : (
+                  <div className="w-full h-full bg-gradient-to-br from-electric-purple/20 to-neon-pink/20 flex items-center justify-center">
+                    <span className="text-2xl font-bold text-gradient">{project.title}</span>
+                  </div>
+                )}
                 <div className="absolute inset-0 bg-gradient-to-t from-midnight-indigo/80 to-transparent"></div>
               </div>
 
