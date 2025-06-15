@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { ExternalLink, Github } from 'lucide-react';
 
@@ -18,12 +17,12 @@ const ProjectsSection = () => {
     },
     {
       id: 2,
-      title: 'AI Dashboard',
-      category: 'Data Visualization',
-      description: 'Interactive dashboard for AI model performance monitoring with real-time analytics and customizable charts using D3.js and React.',
-      technologies: ['React', 'D3.js', 'Python', 'FastAPI', 'PostgreSQL'],
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop',
-      demoUrl: '#',
+      title: 'Food Munch',
+      category: 'Dynamic Website',
+      description: 'A dynamic food delivery website offering seamless ordering experience with interactive menu browsing, real-time order tracking, and responsive design for optimal user experience across all devices.',
+      technologies: ['HTML', 'CSS', 'JavaScript'],
+      image: 'https://res.cloudinary.com/di7esue4w/image/upload/v1748881520/Screenshot_2025-06-02_212021_smolrg.png',
+      demoUrl: 'https://heroic-faloodeh-4fdb83.netlify.app/',
       githubUrl: '#'
     },
     {
@@ -71,7 +70,7 @@ const ProjectsSection = () => {
             >
               {/* Project Image */}
               <div className="relative h-48 overflow-hidden">
-                {project.id === 1 ? (
+                {project.id === 1 || project.id === 2 ? (
                   <img 
                     src={project.image} 
                     alt={project.title}
