@@ -137,8 +137,8 @@ const ProjectsSection = () => {
                   ))}
                 </div>
 
-                {/* Action Buttons */}
-                <div className="flex gap-4 mt-2 pb-3">
+                {/* Action Buttons with extra margin at bottom */}
+                <div className="flex gap-4 mt-2 mb-6">
                   <a
                     href={project.demoUrl}
                     target="_blank"
