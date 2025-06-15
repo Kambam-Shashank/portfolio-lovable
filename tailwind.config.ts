@@ -96,6 +96,10 @@ export default {
 				'typing': 'typing 3.5s steps(40, end), blink-caret 0.75s step-end infinite',
 				'spin-slow': 'spin 8s linear infinite',
 				'reverse-spin': 'reverse-spin 6s linear infinite',
+				'bounce-slow': 'bounce-slow 4s ease-in-out infinite',
+				'twinkle': 'twinkle 2s ease-in-out infinite',
+				'breathe': 'breathe 4s ease-in-out infinite',
+				'drift': 'drift 8s ease-in-out infinite',
 			},
 			keyframes: {
 				'accordion-down': {
@@ -189,6 +193,50 @@ export default {
 				'reverse-spin': {
 					'0%': { transform: 'rotate(0deg)' },
 					'100%': { transform: 'rotate(-360deg)' }
+				},
+				'bounce-slow': {
+					'0%, 100%': {
+						transform: 'translateY(0)',
+						animationTimingFunction: 'cubic-bezier(0.8, 0, 1, 1)'
+					},
+					'50%': {
+						transform: 'translateY(-25%)',
+						animationTimingFunction: 'cubic-bezier(0, 0, 0.2, 1)'
+					}
+				},
+				'twinkle': {
+					'0%, 100%': {
+						opacity: '0.3',
+						transform: 'scale(1)'
+					},
+					'50%': {
+						opacity: '1',
+						transform: 'scale(1.2)'
+					}
+				},
+				'breathe': {
+					'0%, 100%': {
+						transform: 'scale(1)',
+						opacity: '0.7'
+					},
+					'50%': {
+						transform: 'scale(1.1)',
+						opacity: '1'
+					}
+				},
+				'drift': {
+					'0%, 100%': {
+						transform: 'translateX(0) translateY(0)'
+					},
+					'25%': {
+						transform: 'translateX(10px) translateY(-10px)'
+					},
+					'50%': {
+						transform: 'translateX(-5px) translateY(-20px)'
+					},
+					'75%': {
+						transform: 'translateX(-10px) translateY(-5px)'
+					}
 				}
 			}
 		}
