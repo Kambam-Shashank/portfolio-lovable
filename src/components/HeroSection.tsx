@@ -1,9 +1,8 @@
-
 import React, { useState, useEffect } from 'react';
 
 const HeroSection = () => {
   const [displayedText, setDisplayedText] = useState('');
-  const fullText = 'Frontend Developer | UI/UX Enthusiast';
+  const fullText = 'Full Stack Developer';
   
   useEffect(() => {
     let currentIndex = 0;

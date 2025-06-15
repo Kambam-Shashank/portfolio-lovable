@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect } from 'react';
 
 const Navigation = () => {
@@ -53,7 +52,7 @@ const Navigation = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="font-space-grotesk font-bold text-xl text-gradient">
-            S
+            Portfolio
           </div>
           
           <div className="hidden md:block">
