@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react';
 import { ExternalLink, Github } from 'lucide-react';
 
@@ -79,14 +80,14 @@ const ProjectsSection = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6 sm:gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-10 sm:gap-12">
           {projects.map((project, index) => (
             <div
               key={project.id}
               className={`
-                group relative bg-midnight-indigo/80 backdrop-blur-sm rounded-2xl overflow-hidden
-                transition-all duration-300 hover:shadow-2xl hover:shadow-electric-purple/30 hover:-translate-y-2
-                flex flex-col h-full min-h-[460px] max-h-[540px]
+                group relative bg-midnight-indigo/80 backdrop-blur-sm rounded-2xl overflow-visible 
+                transition-transform duration-500 hover:shadow-2xl hover:shadow-electric-purple/40 hover:-translate-y-2 hover:scale-105
+                flex flex-col h-full min-h-[500px] max-h-[580px] mb-8
               `}
               style={{ animationDelay: `${index * 0.2}s` }}
             >
@@ -105,7 +106,7 @@ const ProjectsSection = () => {
               </div>
 
               {/* Project Content */}
-              <div className="p-4 sm:p-6 flex flex-col justify-between flex-1 min-h-[220px]">
+              <div className="p-4 sm:p-6 flex flex-col justify-between flex-1 min-h-[220px] pb-2">
                 <div>
                   <div className="flex items-center justify-between mb-3">
                     <span className="text-xs sm:text-sm text-neon-pink font-medium px-2 sm:px-3 py-1 bg-neon-pink/10 rounded-full">
@@ -148,7 +149,7 @@ const ProjectsSection = () => {
                                hover:shadow-blue-500/25 flex items-center justify-center gap-2 text-sm sm:text-base min-w-0"
                   >
                     Live Demo
-                    <ExternalLink size={16} />
+                    <span className="ml-2"><ExternalLink size={16} /></span>
                   </a>
                   <a
                     href={project.githubUrl}
@@ -156,10 +157,10 @@ const ProjectsSection = () => {
                     rel="noopener noreferrer"
                     className="flex-1 px-3 sm:px-4 py-2 border-2 border-electric-purple text-electric-purple
                                text-center rounded-lg transition-all duration-300 hover:bg-electric-purple 
-                               hover:text-white hover:scale-105 flex items-center justify-center gap-2 text-sm sm:text-base min-w-0"
+                               hover:text-white hover:scale-105 flex items-center justify-center gap-2 text-sm sm:text-base min-w-0 border-solid"
                   >
                     GitHub
-                    <Github size={16} />
+                    <span className="ml-2"><Github size={16} /></span>
                   </a>
                 </div>
               </div>
@@ -190,3 +191,4 @@ const ProjectsSection = () => {
 };
 
 export default ProjectsSection;
+
