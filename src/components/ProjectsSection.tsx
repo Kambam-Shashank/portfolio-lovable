@@ -87,25 +87,24 @@ const ProjectsSection = () => {
                 group relative bg-midnight-indigo/80 backdrop-blur-sm rounded-2xl border border-electric-purple/10 overflow-hidden
                 transition-all duration-500 hover:scale-105 
                 hover:shadow-2xl hover:shadow-electric-purple/20 animate-scale-in
-                max-h-[320px] group-hover:max-h-[600px]
+                max-h-[420px] group-hover:max-h-[600px]
                 flex flex-col
               `}
               style={{ animationDelay: `${index * 0.2}s` }}
             >
               {/* Project Image */}
-              <div className="relative h-40 sm:h-48 md:h-56 overflow-hidden">
+              <div className="relative flex justify-center items-center bg-midnight-indigo" style={{ minHeight: '220px', height: '220px', width: '100%' }}>
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-full object-cover object-top brightness-110 contrast-110 saturate-110 
-                  transition-transform duration-500 scale-110 group-hover:scale-100 z-10 bg-gradient-to-r from-midnight-indigo to-jet-black"
+                  className="w-auto h-full max-h-[220px] object-contain bg-midnight-indigo transition-transform duration-500 z-10"
                   onError={() => {
                     console.log('Image failed to load:', project.image);
                   }}
                   style={{ backgroundColor: '#1f1f47' }}
                 />
-                {/* Make overlay semi-transparent and pointer-events-none */}
-                <div className="absolute inset-0 bg-gradient-to-t from-midnight-indigo/70 to-transparent pointer-events-none z-20"></div>
+                {/* Remove or soften overlay so image is always visible */}
+                <div className="absolute inset-0 bg-gradient-to-t from-midnight-indigo/60 to-transparent pointer-events-none z-20"></div>
                 
                 {/* Hover Description Overlay */}
                 <div className="absolute inset-0 bg-midnight-indigo/95 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center p-4 sm:p-6 z-30">
