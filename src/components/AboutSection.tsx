@@ -1,3 +1,4 @@
+
 import React from 'react';
 
 const AboutSection = () => {
@@ -5,7 +6,7 @@ const AboutSection = () => {
     {
       year: '2023',
       title: 'Frontend Developer',
-      company: 'StartupXYZ',
+      company: '',
       description: 'Built responsive web applications from concept to deployment, focusing on performance and user experience.'
     },
     {
