@@ -33,7 +33,7 @@ const SkillsSection = () => {
 
   // Updated technologies list as requested by the user.
   const technologies = [
-    'HTML5', 'CSS3', 'Tailwind CSS', 'JavaScript', 'Python', 'C++', 'Node.js', 'SQL'
+    'HTML5', 'CSS3', 'Tailwind CSS', 'JavaScript', 'Python', 'C++', 'Node.js', 'SQL', 'Bootstrap'
   ];
 
   return (
@@ -98,7 +98,7 @@ const SkillsSection = () => {
                 className="px-3 sm:px-4 py-2 bg-midnight-indigo/50 border border-electric-purple/20 
                          text-text-light rounded-full transition-all duration-300 
                          hover:bg-electric-purple/20 hover:border-electric-purple 
-                         hover:text-electric-purple hover:scale-105 animate-fade-in text-sm sm:text-base"
+                         hover:text-electric-purple hover:scale-105 animate-fade-in text-sm sm:text-base hover:animate-rotate-360"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 {tech}
