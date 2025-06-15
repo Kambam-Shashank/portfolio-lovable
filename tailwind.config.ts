@@ -1,3 +1,4 @@
+
 import type { Config } from "tailwindcss";
 
 export default {
@@ -100,6 +101,7 @@ export default {
 				'twinkle': 'twinkle 2s ease-in-out infinite',
 				'breathe': 'breathe 4s ease-in-out infinite',
 				'drift': 'drift 8s ease-in-out infinite',
+				'draw': 'draw 8s ease-in-out infinite',
 			},
 			keyframes: {
 				'accordion-down': {
@@ -236,6 +238,25 @@ export default {
 					},
 					'75%': {
 						transform: 'translateX(-10px) translateY(-5px)'
+					}
+				},
+				'draw': {
+					'0%': {
+						strokeDashoffset: '2000'
+					},
+					'50%': {
+						strokeDashoffset: '0'
+					},
+					'100%': {
+						strokeDashoffset: '-2000'
+					}
+				},
+				'fadeIn': {
+					'0%': {
+						opacity: '0'
+					},
+					'100%': {
+						opacity: '1'
 					}
 				}
 			}
