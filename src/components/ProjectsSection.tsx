@@ -90,10 +90,11 @@ const ProjectsSection = () => {
             >
               {/* Project Image */}
               <div className="relative h-40 sm:h-48 md:h-56 overflow-hidden">
-                <img 
-                  src={project.image} 
+                <img
+                  src={project.image}
                   alt={project.title}
-                  className="w-full h-full object-cover object-top brightness-110 contrast-110 saturate-110 transition-transform duration-500 group-hover:scale-110"
+                  className="w-full h-full object-cover object-top brightness-110 contrast-110 saturate-110 
+                  transition-transform duration-500 scale-110 group-hover:scale-100"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-midnight-indigo/80 to-transparent"></div>
                 
