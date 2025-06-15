@@ -45,6 +45,26 @@ const ProjectsSection = () => {
       image: 'https://res.cloudinary.com/di7esue4w/image/upload/v1748881903/Screenshot_2025-06-02_220130_nxrl7m.png',
       demoUrl: 'https://jobs-search-phi.vercel.app/',
       githubUrl: 'https://github.com/Kambam-Shashank/Jobs-Search'
+    },
+    {
+      id: 5,
+      title: 'E-Commerce Platform',
+      category: 'Full Stack Application',
+      description: 'A comprehensive e-commerce platform with user authentication, product catalog, shopping cart functionality, payment integration, and admin dashboard. Built with modern web technologies for optimal performance and user experience.',
+      technologies: ['React.js', 'Node.js', 'MongoDB', 'Express.js', 'Stripe API'],
+      image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=600&fit=crop',
+      demoUrl: '#',
+      githubUrl: '#'
+    },
+    {
+      id: 6,
+      title: 'Weather Dashboard',
+      category: 'API Integration Project',
+      description: 'A responsive weather dashboard that provides real-time weather information, forecasts, and weather maps. Features location-based weather data, search functionality, and beautiful weather visualizations with interactive charts.',
+      technologies: ['JavaScript', 'HTML', 'CSS', 'Weather API', 'Chart.js'],
+      image: 'https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=800&h=600&fit=crop',
+      demoUrl: '#',
+      githubUrl: '#'
     }
   ];
 
@@ -60,7 +80,7 @@ const ProjectsSection = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, index) => (
             <div
               key={project.id}
