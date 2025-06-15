@@ -31,7 +31,7 @@ const ProjectsSection = () => {
       category: 'Online loan providing website',
       description: 'LoanWise is an innovative loan giving app designed to simplify the borrowing process. Get quick and easy access to financial solutions tailored to your needs, all through a user-friendly platform that streamlines applications.',
       technologies: ['HTML', 'CSS', 'JavaScript', 'React.js', 'AI Tools'],
-      image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=400&fit=crop',
+      image: 'https://res.cloudinary.com/di7esue4w/image/upload/v1748883959/Screenshot_2025-06-02_223534_mvefaq.png',
       demoUrl: 'https://p-6055.lovable.app/',
       githubUrl: '#'
     },
@@ -41,7 +41,7 @@ const ProjectsSection = () => {
       category: 'Jobs search website',
       description: 'JobbyApp is a dynamic platform for discovering your dream job. It seamlessly connects talented individuals with exciting career opportunities, making your job search efficient and effective. Find roles that match your skills and aspirations.',
       technologies: ['HTML', 'CSS', 'JavaScript', 'React.js'],
-      image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=400&fit=crop',
+      image: 'https://res.cloudinary.com/di7esue4w/image/upload/v1748881903/Screenshot_2025-06-02_220130_nxrl7m.png',
       demoUrl: 'https://jobs-search-phi.vercel.app/',
       githubUrl: 'https://github.com/Kambam-Shashank/Jobs-Search'
     }
@@ -70,7 +70,7 @@ const ProjectsSection = () => {
             >
               {/* Project Image */}
               <div className="relative h-48 overflow-hidden">
-                {project.id === 1 || project.id === 2 ? (
+                {project.id === 1 || project.id === 2 || project.id === 3 || project.id === 4 ? (
                   <img 
                     src={project.image} 
                     alt={project.title}
