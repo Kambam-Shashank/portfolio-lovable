@@ -84,39 +84,27 @@ const ProjectsSection = () => {
             <div
               key={project.id}
               className={`
-                group relative bg-midnight-indigo/80 backdrop-blur-sm rounded-2xl border border-electric-purple/10 overflow-hidden
+                group relative bg-midnight-indigo/80 backdrop-blur-sm rounded-2xl overflow-hidden
                 transition-all duration-500 hover:scale-105 
                 hover:shadow-2xl hover:shadow-electric-purple/20 animate-scale-in
-                max-h-[420px] group-hover:max-h-[600px]
+                max-h-[480px] group-hover:max-h-[600px]
                 flex flex-col
               `}
               style={{ animationDelay: `${index * 0.2}s` }}
             >
-              {/* Project Image */}
-              <div className="relative flex justify-center items-center bg-midnight-indigo" style={{ minHeight: '220px', height: '220px', width: '100%' }}>
+              {/* Project Image - FULL WIDTH */}
+              <div className="relative w-full aspect-[16/9] bg-midnight-indigo flex items-center justify-center">
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-auto h-full max-h-[220px] object-contain bg-midnight-indigo transition-transform duration-500 z-10"
+                  className="w-full h-full object-cover transition-transform duration-500 z-10"
                   onError={() => {
                     console.log('Image failed to load:', project.image);
                   }}
                   style={{ backgroundColor: '#1f1f47' }}
                 />
-                {/* Remove or soften overlay so image is always visible */}
-                <div className="absolute inset-0 bg-gradient-to-t from-midnight-indigo/60 to-transparent pointer-events-none z-20"></div>
-                
-                {/* Hover Description Overlay */}
-                <div className="absolute inset-0 bg-midnight-indigo/95 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center p-4 sm:p-6 z-30">
-                  <div className="text-center">
-                    <h3 className="text-lg sm:text-xl font-space-grotesk font-semibold text-gradient mb-2 sm:mb-3">
-                      {project.title}
-                    </h3>
-                    <p className="text-text-light/90 text-xs sm:text-sm leading-relaxed">
-                      {project.description}
-                    </p>
-                  </div>
-                </div>
+                {/* Light overlay for fallback readability but very subtle */}
+                <div className="absolute inset-0 bg-gradient-to-t from-midnight-indigo/40 to-transparent pointer-events-none z-20"></div>
               </div>
 
               {/* Project Content */}
@@ -152,8 +140,8 @@ const ProjectsSection = () => {
                   ))}
                 </div>
 
-                {/* Action Buttons */}
-                <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mt-auto">
+                {/* Action Buttons -- always visible */}
+                <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mt-auto z-50">
                   <a
                     href={project.demoUrl}
                     target="_blank"
@@ -161,6 +149,7 @@ const ProjectsSection = () => {
                     className="flex-1 px-3 sm:px-4 py-2 bg-gradient-blue text-white text-center rounded-lg 
                              transition-all duration-300 hover:scale-105 hover:shadow-lg 
                              hover:shadow-blue-500/25 flex items-center justify-center gap-2 text-sm sm:text-base"
+                    style={{ minWidth: 0 }}
                   >
                     <ExternalLink size={14} />
                     Live Demo
@@ -172,6 +161,7 @@ const ProjectsSection = () => {
                     className="flex-1 px-3 sm:px-4 py-2 border border-electric-purple text-electric-purple 
                              text-center rounded-lg transition-all duration-300 hover:bg-electric-purple 
                              hover:text-white hover:scale-105 flex items-center justify-center gap-2 text-sm sm:text-base"
+                    style={{ minWidth: 0 }}
                   >
                     <Github size={14} />
                     GitHub
