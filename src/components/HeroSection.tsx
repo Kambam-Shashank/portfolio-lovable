@@ -40,7 +40,7 @@ const HeroSection = () => {
         <div className="animate-fade-in">
           <h1 className="text-5xl md:text-7xl font-space-grotesk font-bold mb-6">
             Hi, I'm{' '}
-            <span className="text-gradient">Alex Morgan</span>
+            <span className="text-gradient">Shashank</span>
           </h1>
           
           <div className="h-12 mb-8">

@@ -48,7 +48,7 @@ const AboutSection = () => {
               <div className="w-80 h-80 mx-auto lg:mx-0 rounded-2xl bg-gradient-purple p-1">
                 <div className="w-full h-full bg-jet-black rounded-2xl flex items-center justify-center">
                   <div className="w-72 h-72 bg-gradient-to-br from-electric-purple/20 to-neon-pink/20 rounded-xl flex items-center justify-center">
-                    <span className="text-6xl font-bold text-gradient">AM</span>
+                    <span className="text-6xl font-bold text-gradient">S</span>
                   </div>
                 </div>
               </div>
@@ -60,7 +60,7 @@ const AboutSection = () => {
             
             <div className="mt-8 text-center lg:text-left">
               <h3 className="text-2xl font-space-grotesk font-semibold text-white mb-4">
-                Alex Morgan
+                Shashank
               </h3>
               <p className="text-lg text-text-light/80 leading-relaxed">
                 I'm a passionate frontend developer with 5+ years of experience creating 
