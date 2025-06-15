@@ -30,36 +30,8 @@ const AboutSection = () => {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 items-center">
-          {/* Profile Image and Info */}
-          <div className="animate-slide-in-left order-2 lg:order-1">
-            <div className="relative">
-              <div className="w-64 h-64 sm:w-72 sm:h-72 lg:w-80 lg:h-80 mx-auto lg:mx-0 rounded-2xl bg-jet-black p-1">
-                <div className="w-full h-full bg-jet-black rounded-2xl overflow-hidden">
-                  <img 
-                    src="https://res.cloudinary.com/di7esue4w/image/upload/v1748721348/img2_m1guxo.jpg" 
-                    alt="Shashank"
-                    className="w-full h-full object-cover rounded-xl"
-                  />
-                </div>
-              </div>
-              
-              {/* Floating elements */}
-              <div className="absolute -top-2 sm:-top-4 -right-2 sm:-right-4 w-6 sm:w-8 h-6 sm:h-8 bg-electric-purple rounded-full animate-float opacity-60"></div>
-              <div className="absolute -bottom-2 sm:-bottom-4 -left-2 sm:-left-4 w-4 sm:w-6 h-4 sm:h-6 bg-neon-pink rounded-full animate-float opacity-50"></div>
-            </div>
-            
-            <div className="mt-6 sm:mt-8 text-center lg:text-left px-4 lg:px-0">
-              <h3 className="text-xl sm:text-2xl font-space-grotesk font-semibold text-white mb-3 sm:mb-4">
-                Shashank
-              </h3>
-              <p className="text-base sm:text-lg text-text-light/80 leading-relaxed">
-                Hi, I'm Shashank — a passionate frontend developer with a love for crafting beautiful, responsive, and interactive web experiences. I specialize in React, Tailwind CSS, and modern web animations. Whether it's building elegant UIs or solving real-world problems with clean code, I aim to deliver work that blends creativity with performance
-              </p>
-            </div>
-          </div>
-
-          {/* Timeline */}
-          <div className="animate-slide-in-right order-1 lg:order-2">
+          {/* Timeline - now appears on the left */}
+          <div className="animate-slide-in-left order-1">
             <h3 className="text-xl sm:text-2xl font-space-grotesk font-semibold text-white mb-6 sm:mb-8 text-center lg:text-left">
               My Journey
             </h3>
@@ -88,6 +60,34 @@ const AboutSection = () => {
                   </div>
                 </div>
               ))}
+            </div>
+          </div>
+
+          {/* Profile Image and Info - now appears on the right */}
+          <div className="animate-slide-in-right order-2">
+            <div className="relative">
+              <div className="w-64 h-64 sm:w-72 sm:h-72 lg:w-80 lg:h-80 mx-auto lg:mx-0 rounded-2xl bg-jet-black p-1">
+                <div className="w-full h-full bg-jet-black rounded-2xl overflow-hidden">
+                  <img 
+                    src="https://res.cloudinary.com/di7esue4w/image/upload/v1748721348/img2_m1guxo.jpg" 
+                    alt="Shashank"
+                    className="w-full h-full object-cover rounded-xl"
+                  />
+                </div>
+              </div>
+              
+              {/* Floating elements */}
+              <div className="absolute -top-2 sm:-top-4 -right-2 sm:-right-4 w-6 sm:w-8 h-6 sm:h-8 bg-electric-purple rounded-full animate-float opacity-60"></div>
+              <div className="absolute -bottom-2 sm:-bottom-4 -left-2 sm:-left-4 w-4 sm:w-6 h-4 sm:h-6 bg-neon-pink rounded-full animate-float opacity-50"></div>
+            </div>
+            
+            <div className="mt-6 sm:mt-8 text-center lg:text-left px-4 lg:px-0">
+              <h3 className="text-xl sm:text-2xl font-space-grotesk font-semibold text-white mb-3 sm:mb-4">
+                Shashank
+              </h3>
+              <p className="text-base sm:text-lg text-text-light/80 leading-relaxed">
+                Hi, I'm Shashank — a passionate frontend developer with a love for crafting beautiful, responsive, and interactive web experiences. I specialize in React, Tailwind CSS, and modern web animations. Whether it's building elegant UIs or solving real-world problems with clean code, I aim to deliver work that blends creativity with performance
+              </p>
             </div>
           </div>
         </div>
