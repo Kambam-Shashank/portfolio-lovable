@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { ExternalLink, Github } from 'lucide-react';
 
@@ -84,9 +83,12 @@ const ProjectsSection = () => {
           {projects.map((project, index) => (
             <div
               key={project.id}
-              className={`group relative backdrop-blur-sm
-                         rounded-2xl overflow-hidden transition-all duration-500 hover:scale-105 
-                         hover:shadow-2xl hover:shadow-electric-purple/20 animate-scale-in`}
+              className={`
+                group relative backdrop-blur-sm rounded-2xl overflow-hidden
+                transition-all duration-500 hover:scale-105 
+                hover:shadow-2xl hover:shadow-electric-purple/20 animate-scale-in
+                max-h-[290px] group-hover:max-h-[650px]
+              `}
               style={{ animationDelay: `${index * 0.2}s` }}
             >
               {/* Project Image */}
@@ -130,10 +132,6 @@ const ProjectsSection = () => {
                     text-text-light/80 mb-4 text-sm sm:text-base transition-all duration-300
                     line-clamp-2 group-hover:line-clamp-none
                   `}
-                  style={{
-                    maxHeight: '3em', // for transition
-                    transition: 'max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1)',
-                  }}
                 >
                   {project.description}
                 </p>
