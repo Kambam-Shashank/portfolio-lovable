@@ -5,10 +5,10 @@ const SkillsSection = () => {
     {
       title: 'Frontend Development',
       skills: [
-        { name: 'React/Next.js', level: 95 },
-        { name: 'TypeScript', level: 90 },
-        { name: 'Vue.js', level: 85 },
-        { name: 'CSS/Sass', level: 92 },
+        { name: 'HTML5', level: 95 },
+        { name: 'CSS3', level: 92 },
+        { name: 'Tailwind CSS', level: 90 },
+        { name: 'React.js', level: 95 },
       ]
     },
     {
