@@ -1,4 +1,3 @@
-
 import React from 'react';
 
 const SkillsSection = () => {
@@ -32,10 +31,9 @@ const SkillsSection = () => {
     }
   ];
 
+  // Updated technologies list as requested by the user.
   const technologies = [
-    'JavaScript', 'TypeScript', 'React', 'Vue.js', 'Node.js', 'Python',
-    'HTML5', 'CSS3', 'Sass', 'Tailwind CSS', 'MongoDB', 'PostgreSQL',
-    'Firebase', 'AWS', 'Docker', 'Git', 'Figma', 'Adobe XD'
+    'HTML5', 'CSS3', 'Tailwind CSS', 'JavaScript', 'Python', 'C++', 'Node.js', 'SQL'
   ];
 
   return (
