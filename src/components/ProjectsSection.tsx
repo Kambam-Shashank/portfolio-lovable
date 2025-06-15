@@ -1,4 +1,6 @@
+
 import React, { useState } from 'react';
+import { ExternalLink, Github } from 'lucide-react';
 
 const ProjectsSection = () => {
   const [selectedProject, setSelectedProject] = useState<number | null>(null);
@@ -119,8 +121,9 @@ const ProjectsSection = () => {
                     rel="noopener noreferrer"
                     className="flex-1 px-4 py-2 bg-gradient-blue text-white text-center rounded-lg 
                              transition-all duration-300 hover:scale-105 hover:shadow-lg 
-                             hover:shadow-blue-500/25"
+                             hover:shadow-blue-500/25 flex items-center justify-center gap-2"
                   >
+                    <ExternalLink size={16} />
                     Live Demo
                   </a>
                   <a
@@ -129,8 +132,9 @@ const ProjectsSection = () => {
                     rel="noopener noreferrer"
                     className="flex-1 px-4 py-2 border border-electric-purple text-electric-purple 
                              text-center rounded-lg transition-all duration-300 hover:bg-electric-purple 
-                             hover:text-white hover:scale-105"
+                             hover:text-white hover:scale-105 flex items-center justify-center gap-2"
                   >
+                    <Github size={16} />
                     GitHub
                   </a>
                 </div>
