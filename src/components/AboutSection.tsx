@@ -1,4 +1,5 @@
 
+
 import React from 'react';
 
 const AboutSection = () => {
@@ -53,9 +54,7 @@ const AboutSection = () => {
                 Shashank
               </h3>
               <p className="text-lg text-text-light/80 leading-relaxed">
-                I'm a passionate frontend developer with 5+ years of experience creating 
-                beautiful, functional web applications. I love turning complex problems 
-                into simple, elegant solutions that users enjoy interacting with.
+                Hi, I'm Shashank — a passionate frontend developer with a love for crafting beautiful, responsive, and interactive web experiences. I specialize in React, Tailwind CSS, and modern web animations. Whether it's building elegant UIs or solving real-world problems with clean code, I aim to deliver work that blends creativity with performance
               </p>
             </div>
           </div>
@@ -99,3 +98,4 @@ const AboutSection = () => {
 };
 
 export default AboutSection;
+
