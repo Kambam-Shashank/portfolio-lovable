@@ -84,10 +84,11 @@ const ProjectsSection = () => {
             <div
               key={project.id}
               className={`
-                group relative backdrop-blur-sm rounded-2xl overflow-hidden
+                group relative bg-midnight-indigo/80 backdrop-blur-sm rounded-2xl border border-electric-purple/10 overflow-hidden
                 transition-all duration-500 hover:scale-105 
                 hover:shadow-2xl hover:shadow-electric-purple/20 animate-scale-in
-                max-h-[290px] group-hover:max-h-[650px]
+                max-h-[320px] group-hover:max-h-[600px]
+                flex flex-col
               `}
               style={{ animationDelay: `${index * 0.2}s` }}
             >
@@ -115,29 +116,28 @@ const ProjectsSection = () => {
               </div>
 
               {/* Project Content */}
-              <div className="p-4 sm:p-6">
-                <div className="flex items-center justify-between mb-3">
-                  <span className="text-xs sm:text-sm text-neon-pink font-medium px-2 sm:px-3 py-1 bg-neon-pink/10 rounded-full">
-                    {project.category}
-                  </span>
+              <div className="p-4 sm:p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <div className="flex items-center justify-between mb-3">
+                    <span className="text-xs sm:text-sm text-neon-pink font-medium px-2 sm:px-3 py-1 bg-neon-pink/10 rounded-full">
+                      {project.category}
+                    </span>
+                  </div>
+                  <h3 className="text-lg sm:text-xl font-space-grotesk font-semibold text-white mb-2 group-hover:text-gradient transition-all duration-300">
+                    {project.title}
+                  </h3>
+                  <p
+                    className={`
+                      text-text-light/80 mb-3 text-sm sm:text-base transition-all duration-300
+                      line-clamp-2 group-hover:line-clamp-none
+                    `}
+                  >
+                    {project.description}
+                  </p>
                 </div>
 
-                <h3 className="text-lg sm:text-xl font-space-grotesk font-semibold text-white mb-3 group-hover:text-gradient transition-all duration-300">
-                  {project.title}
-                </h3>
-
-                {/* Project Description with expanding effect */}
-                <p
-                  className={`
-                    text-text-light/80 mb-4 text-sm sm:text-base transition-all duration-300
-                    line-clamp-2 group-hover:line-clamp-none
-                  `}
-                >
-                  {project.description}
-                </p>
-
                 {/* Technologies */}
-                <div className="flex flex-wrap gap-1 sm:gap-2 mb-4 sm:mb-6">
+                <div className="flex flex-wrap gap-1 sm:gap-2 mb-5">
                   {project.technologies.map((tech, techIndex) => (
                     <span
                       key={techIndex}
@@ -149,7 +149,7 @@ const ProjectsSection = () => {
                 </div>
 
                 {/* Action Buttons */}
-                <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
+                <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mt-auto">
                   <a
                     href={project.demoUrl}
                     target="_blank"
