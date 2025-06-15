@@ -1,4 +1,3 @@
-
 import type { Config } from "tailwindcss";
 
 export default {
@@ -83,6 +82,7 @@ export default {
 				'gradient-blue': 'linear-gradient(135deg, #00f2fe 0%, #4facfe 100%)',
 				'gradient-purple': 'linear-gradient(135deg, #6c5ce7 0%, #fd79a8 100%)',
 				'gradient-dark': 'linear-gradient(135deg, #0f0f0f 0%, #1f1f47 100%)',
+				'gradient-radial': 'radial-gradient(circle, var(--tw-gradient-stops))',
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
@@ -94,6 +94,8 @@ export default {
 				'float': 'float 3s ease-in-out infinite',
 				'glow': 'glow 2s ease-in-out infinite alternate',
 				'typing': 'typing 3.5s steps(40, end), blink-caret 0.75s step-end infinite',
+				'spin-slow': 'spin 8s linear infinite',
+				'reverse-spin': 'reverse-spin 6s linear infinite',
 			},
 			keyframes: {
 				'accordion-down': {
@@ -183,6 +185,10 @@ export default {
 					'50%': {
 						borderColor: '#6c5ce7'
 					}
+				},
+				'reverse-spin': {
+					'0%': { transform: 'rotate(0deg)' },
+					'100%': { transform: 'rotate(-360deg)' }
 				}
 			}
 		}
