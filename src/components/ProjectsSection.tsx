@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react';
 import { ExternalLink, Github } from 'lucide-react';
 
@@ -68,18 +69,18 @@ const ProjectsSection = () => {
   ];
 
   return (
-    <section id="projects" className="py-20 px-4 sm:px-6 lg:px-8 bg-jet-black/50">
+    <section id="projects" className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8 bg-jet-black/50">
       <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-space-grotesk font-bold text-gradient mb-4">
+        <div className="text-center mb-12 sm:mb-16">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-space-grotesk font-bold text-gradient mb-4">
             Featured Projects
           </h2>
-          <p className="text-xl text-text-light/80 max-w-3xl mx-auto">
+          <p className="text-lg sm:text-xl text-text-light/80 max-w-3xl mx-auto">
             A showcase of my recent work and creative solutions
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6 sm:gap-8">
           {projects.map((project, index) => (
             <div
               key={project.id}
@@ -89,7 +90,7 @@ const ProjectsSection = () => {
               style={{ animationDelay: `${index * 0.2}s` }}
             >
               {/* Project Image */}
-              <div className="relative h-56 overflow-hidden">
+              <div className="relative h-40 sm:h-48 md:h-56 overflow-hidden">
                 <img 
                   src={project.image} 
                   alt={project.title}
@@ -98,12 +99,12 @@ const ProjectsSection = () => {
                 <div className="absolute inset-0 bg-gradient-to-t from-midnight-indigo/80 to-transparent"></div>
                 
                 {/* Hover Description Overlay */}
-                <div className="absolute inset-0 bg-midnight-indigo/95 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center p-6">
+                <div className="absolute inset-0 bg-midnight-indigo/95 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center p-4 sm:p-6">
                   <div className="text-center">
-                    <h3 className="text-xl font-space-grotesk font-semibold text-gradient mb-3">
+                    <h3 className="text-lg sm:text-xl font-space-grotesk font-semibold text-gradient mb-2 sm:mb-3">
                       {project.title}
                     </h3>
-                    <p className="text-text-light/90 text-sm leading-relaxed">
+                    <p className="text-text-light/90 text-xs sm:text-sm leading-relaxed">
                       {project.description}
                     </p>
                   </div>
@@ -111,23 +112,23 @@ const ProjectsSection = () => {
               </div>
 
               {/* Project Content */}
-              <div className="p-6">
+              <div className="p-4 sm:p-6">
                 <div className="flex items-center justify-between mb-3">
-                  <span className="text-sm text-neon-pink font-medium px-3 py-1 bg-neon-pink/10 rounded-full">
+                  <span className="text-xs sm:text-sm text-neon-pink font-medium px-2 sm:px-3 py-1 bg-neon-pink/10 rounded-full">
                     {project.category}
                   </span>
                 </div>
 
-                <h3 className="text-xl font-space-grotesk font-semibold text-white mb-3 group-hover:text-gradient transition-all duration-300">
+                <h3 className="text-lg sm:text-xl font-space-grotesk font-semibold text-white mb-3 group-hover:text-gradient transition-all duration-300">
                   {project.title}
                 </h3>
 
-                <p className="text-text-light/80 mb-4 line-clamp-2">
+                <p className="text-text-light/80 mb-4 line-clamp-2 text-sm sm:text-base">
                   {project.description}
                 </p>
 
                 {/* Technologies */}
-                <div className="flex flex-wrap gap-2 mb-6">
+                <div className="flex flex-wrap gap-1 sm:gap-2 mb-4 sm:mb-6">
                   {project.technologies.map((tech, techIndex) => (
                     <span
                       key={techIndex}
@@ -139,27 +140,27 @@ const ProjectsSection = () => {
                 </div>
 
                 {/* Action Buttons */}
-                <div className="flex gap-4">
+                <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
                   <a
                     href={project.demoUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-1 px-4 py-2 bg-gradient-blue text-white text-center rounded-lg 
+                    className="flex-1 px-3 sm:px-4 py-2 bg-gradient-blue text-white text-center rounded-lg 
                              transition-all duration-300 hover:scale-105 hover:shadow-lg 
-                             hover:shadow-blue-500/25 flex items-center justify-center gap-2"
+                             hover:shadow-blue-500/25 flex items-center justify-center gap-2 text-sm sm:text-base"
                   >
-                    <ExternalLink size={16} />
+                    <ExternalLink size={14} />
                     Live Demo
                   </a>
                   <a
                     href={project.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-1 px-4 py-2 border border-electric-purple text-electric-purple 
+                    className="flex-1 px-3 sm:px-4 py-2 border border-electric-purple text-electric-purple 
                              text-center rounded-lg transition-all duration-300 hover:bg-electric-purple 
-                             hover:text-white hover:scale-105 flex items-center justify-center gap-2"
+                             hover:text-white hover:scale-105 flex items-center justify-center gap-2 text-sm sm:text-base"
                   >
-                    <Github size={16} />
+                    <Github size={14} />
                     GitHub
                   </a>
                 </div>
@@ -173,14 +174,14 @@ const ProjectsSection = () => {
           ))}
         </div>
 
-        <div className="text-center mt-12">
+        <div className="text-center mt-8 sm:mt-12">
           <a
             href="https://github.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center px-8 py-4 border-2 border-electric-purple text-electric-purple 
+            className="inline-flex items-center px-6 sm:px-8 py-3 sm:py-4 border-2 border-electric-purple text-electric-purple 
                      font-semibold rounded-lg transition-all duration-300 hover:bg-electric-purple 
-                     hover:text-white hover:scale-105 hover:shadow-lg hover:shadow-electric-purple/25"
+                     hover:text-white hover:scale-105 hover:shadow-lg hover:shadow-electric-purple/25 text-sm sm:text-base"
           >
             View All Projects on GitHub
           </a>

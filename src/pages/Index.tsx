@@ -10,7 +10,7 @@ import ParallaxBackground from '@/components/ParallaxBackground';
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-gradient-dark relative">
+    <div className="min-h-screen bg-gradient-dark relative overflow-x-hidden">
       <ParallaxBackground />
       <div className="relative z-10">
         <Navigation />
@@ -21,9 +21,9 @@ const Index = () => {
         <ContactSection />
         
         {/* Footer */}
-        <footer className="py-8 px-4 sm:px-6 lg:px-8 border-t border-electric-purple/20">
+        <footer className="py-6 sm:py-8 px-4 sm:px-6 lg:px-8 border-t border-electric-purple/20">
           <div className="max-w-7xl mx-auto text-center">
-            <p className="text-text-light/60">
+            <p className="text-text-light/60 text-sm sm:text-base">
               © 2024 Shashank. Built with React, TypeScript & Tailwind CSS
             </p>
           </div>
