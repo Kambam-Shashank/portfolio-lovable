@@ -11,8 +11,8 @@ const ProjectsSection = () => {
       description: 'A modern online liquor mart platform offering a wide selection of premium wines, spirits, and beverages with an intuitive shopping experience, detailed product information, and seamless checkout process.',
       technologies: ['HTML', 'CSS', 'JavaScript', 'AI Tools'],
       image: 'https://res.cloudinary.com/di7esue4w/image/upload/v1748881410/Screenshot_2025-06-02_211323_asizbf.png',
-      demoUrl: '#',
-      githubUrl: '#'
+      demoUrl: 'https://majestic-sprite-e0c18e.netlify.app/',
+      githubUrl: 'https://github.com/Kambam-Shashank/Kick-Starter'
     },
     {
       id: 2,
@@ -73,14 +73,14 @@ const ProjectsSection = () => {
                   <img 
                     src={project.image} 
                     alt={project.title}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover object-top brightness-110 contrast-110 saturate-110"
                   />
                 ) : (
                   <div className="w-full h-full bg-gradient-to-br from-electric-purple/20 to-neon-pink/20 flex items-center justify-center">
                     <span className="text-2xl font-bold text-gradient">{project.title}</span>
                   </div>
                 )}
-                <div className="absolute inset-0 bg-gradient-to-t from-midnight-indigo/80 to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-midnight-indigo/60 to-transparent"></div>
               </div>
 
               {/* Project Content */}
@@ -115,6 +115,8 @@ const ProjectsSection = () => {
                 <div className="flex gap-4">
                   <a
                     href={project.demoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="flex-1 px-4 py-2 bg-gradient-blue text-white text-center rounded-lg 
                              transition-all duration-300 hover:scale-105 hover:shadow-lg 
                              hover:shadow-blue-500/25"
@@ -123,6 +125,8 @@ const ProjectsSection = () => {
                   </a>
                   <a
                     href={project.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="flex-1 px-4 py-2 border border-electric-purple text-electric-purple 
                              text-center rounded-lg transition-all duration-300 hover:bg-electric-purple 
                              hover:text-white hover:scale-105"
