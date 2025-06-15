@@ -41,12 +41,12 @@ const SkillsSection = () => {
           </p>
         </div>
 
-        {/* Skill Progress Bars */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 mb-12 sm:mb-16">
+        {/* Skill Progress Bars: Each category takes full width now */}
+        <div className="flex flex-col gap-6 sm:gap-8 mb-12 sm:mb-16">
           {skillCategories.map((category, categoryIndex) => (
             <div
               key={categoryIndex}
-              className="bg-midnight-indigo/30 backdrop-blur-sm border border-electric-purple/20 
+              className="w-full bg-midnight-indigo/30 backdrop-blur-sm border border-electric-purple/20 
                          rounded-2xl p-4 sm:p-6 card-hover animate-scale-in"
               style={{ animationDelay: `${categoryIndex * 0.2}s` }}
             >
@@ -129,3 +129,4 @@ const SkillsSection = () => {
 };
 
 export default SkillsSection;
+
