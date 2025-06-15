@@ -27,23 +27,23 @@ const ProjectsSection = () => {
     },
     {
       id: 3,
-      title: 'Social Media App',
-      category: 'Mobile Development',
-      description: 'Cross-platform social media application with real-time messaging, photo sharing, and social features built with React Native.',
-      technologies: ['React Native', 'Firebase', 'Redux', 'Expo', 'TypeScript'],
+      title: 'LoanWise',
+      category: 'Online loan providing website',
+      description: 'LoanWise is an innovative loan giving app designed to simplify the borrowing process. Get quick and easy access to financial solutions tailored to your needs, all through a user-friendly platform that streamlines applications.',
+      technologies: ['HTML', 'CSS', 'JavaScript', 'React.js', 'AI Tools'],
       image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=400&fit=crop',
-      demoUrl: '#',
+      demoUrl: 'https://p-6055.lovable.app/',
       githubUrl: '#'
     },
     {
       id: 4,
-      title: 'Task Management Tool',
-      category: 'Productivity',
-      description: 'Collaborative task management platform with team features, time tracking, and project analytics built with modern web technologies.',
-      technologies: ['Vue.js', 'Express.js', 'MySQL', 'WebSocket', 'Docker'],
+      title: 'JobbyApp',
+      category: 'Jobs search website',
+      description: 'JobbyApp is a dynamic platform for discovering your dream job. It seamlessly connects talented individuals with exciting career opportunities, making your job search efficient and effective. Find roles that match your skills and aspirations.',
+      technologies: ['HTML', 'CSS', 'JavaScript', 'React.js'],
       image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=400&fit=crop',
-      demoUrl: '#',
-      githubUrl: '#'
+      demoUrl: 'https://jobs-search-phi.vercel.app/',
+      githubUrl: 'https://github.com/Kambam-Shashank/Jobs-Search'
     }
   ];
 
