@@ -45,23 +45,23 @@ const ProjectsSection = () => {
     },
     {
       id: 5,
-      title: 'Hotelier',
-      category: 'Rooms Booking App',
-      description: 'Hotelier offers a seamless online platform for discovering and booking a wide range of hotel accommodations to suit every traveler\'s needs.',
-      technologies: ['HTML', 'CSS'],
-      image: 'https://res.cloudinary.com/ddmjgxxon/image/upload/v1749012434/Screenshot_2025-06-04_093515_h3tssu.png',
-      demoUrl: 'https://shashank1234.niat.tech/',
-      githubUrl: '#'
+      title: 'KaratPay (Retailers)',
+      category: 'React Native Expo (Mobile & Web)',
+      description: 'A premium retail management and live commodity rates platform. Built with React Native and Expo, it delivers a seamless, high-performance experience across both mobile and web environments.',
+      technologies: ['React Native', 'Expo', 'React', 'Firebase'],
+      image: '/projects/retailers.png',
+      demoUrl: 'https://retailers-sepia.vercel.app/',
+      githubUrl: 'https://github.com/Kambam-Shashank/retailers'
     },
     {
       id: 6,
-      title: 'HealthTracker Pro',
-      category: 'Health & Fitness App',
-      description: 'A modern health tracking application that monitors daily activities, nutrition, sleep patterns, and wellness goals. Includes personalized insights, progress charts, and integration with wearable devices for comprehensive health management.',
-      technologies: ['React.js', 'Chart.js', 'CSS3', 'Local Storage API'],
-      image: 'https://res.cloudinary.com/di7esue4w/image/upload/v1748884300/health-tracker-screenshot_example.png',
-      demoUrl: '#',
-      githubUrl: '#'
+      title: 'Mnfst Creative Agency',
+      category: 'Creative Agency Platform',
+      description: 'A premium platform for creators and agencies, specializing in video production, branding, and content strategy for high-impact influencers.',
+      technologies: ['React.js', 'Vite', 'Tailwind CSS', 'Framer Motion'],
+      image: '/projects/manifest.png',
+      demoUrl: 'https://www.mnfst.in/',
+      githubUrl: 'https://github.com/mnfstcreativeagency-oss/Mnfst-creative-agency-frontend'
     }
   ];
 
